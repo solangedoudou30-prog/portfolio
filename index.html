@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | DOUDOU ADAMA BOUBA SOLANGE</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-light: #3b82f6;
+            --accent: #0f766e;
+            --text-dark: #1f2937;
+            --text-muted: #4b5563;
+            --bg-light: #f8fafc;
+            --border: #e2e8f0;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #f1f5f9;
+            padding: 40px 20px;
+        }
+
+        .portfolio-container {
+            max-width: 950px;
+            margin: 0 auto;
+            background: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            padding: 50px;
+        }
+
+        /* En-tête / Header */
+        header {
+            display: table;
+            width: 100%;
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .header-left {
+            display: table-cell;
+            vertical-align: middle;
+        }
+
+        .header-right {
+            display: table-cell;
+            vertical-align: middle;
+            text-align: right;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -0.5px;
+            text-transform: uppercase;
+        }
+
+        header .subtitle {
+            font-size: 1.2rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-top: 5px;
+        }
+
+        .contact-item {
+            margin-bottom: 4px;
+        }
+
+        .contact-item strong {
+            color: var(--primary);
+        }
+
+        /* Sections structure */
+        section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            color: var(--primary);
+            border-left: 5px solid var(--accent);
+            padding-left: 12px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        p {
+            text-align: justify;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        /* Tableaux stylisés */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+
+        th {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: left;
+            padding: 12px 16px;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-dark);
+            vertical-align: top;
+        }
+
+        tr:nth-child(even) td {
+            background-color: var(--bg-light);
+        }
+
+        /* Cartes de projets / Éléments de liste */
+        .project-card, .exp-item {
+            background: var(--bg-light);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .project-title, .exp-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .project-meta, .exp-meta {
+            font-size: 0.9rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        ul li::before {
+            content: "•";
+            color: var(--accent);
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        /* Badges de compétences inline */
+        .tech-tags {
+            margin-top: 10px;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 3px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-right: 6px;
+            margin-bottom: 6px;
+        }
+
+        /* Pied de page */
+        footer {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portfolio-container">
+        
+        <!-- EN-TÊTE -->
+        <header>
+            <div class="header-left">
+                <h1>DOUDOU ADAMA BOUBA SOLANGE</h1>
+                <div class="subtitle">Ingénieure en Technologies Numériques &amp; Conceptrice d'Applications</div>
+            </div>
+            <div class="header-right">
+                <div class="contact-item"><strong>Email :</strong> contact@solange-doudou.dev</div>
+                <div class="contact-item"><strong>Téléphone :</strong> +237 6xx xx xx xx</div>
+                <div class="contact-item"><strong>Localisation :</strong> Cameroun</div>
+                <div class="contact-item"><strong>LinkedIn :</strong> linkedin.com/in/solange-doudou</div>
+            </div>
+        </header>
+
+        <!-- À PROPOS -->
+        <section id="about">
+            <h2 class="section-title">1. À Propos de Moi</h2>
+            <p>
+                Passionnée par l'innovation technologique et le développement de solutions logicielles impactantes, je suis une professionnelle rigoureuse dédiée à la création d'applications performantes, intuitives et centrées sur l'utilisateur. Mon parcours académique et technique me permet d'aborder des problématiques complexes en proposant des architectures logicielles fluides, hautement sécurisées et scalables.
+            </p>
+            <p>
+                Dotée d'un fort esprit d'analyse et d'une aptitude naturelle pour le travail d'équipe, j'excelle dans la traduction des besoins fonctionnels en spécifications techniques claires. Mon objectif est de mettre mon expertise au service de projets ambitieux tout en continuant à parfaire mes compétences face aux évolutions constantes de l'écosystème numérique.
+            </p>
+        </section>
+
+        <!-- COMPÉTENCES -->
+        <section id="skills">
+            <h2 class="section-title">2. Compétences Techniques</h2>
+            <p>Un aperçu structuré de mes domaines d'expertise et des technologies que je maîtrise pour mener à bien des projets d'envergure :</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 35%;">Domaine d'Expertise</th>
+                        <th style="width: 65%;">Technologies, Outils &amp; Méthodes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Développement Logiciel &amp; Mobile</strong></td>
+                        <td>Java (JavaFX, Swing), Dart (Flutter), Programmation Orientée Objet (POO)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Gestion de Bases de Données</strong></td>
+                        <td>SQL, SQLite, PostgreSQL, Conception de sch schemas relationnels (UML, Merise)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Design d'Interface &amp; Prototypage</strong></td>
+                        <td>Figma, Wireframing, Maquettage UI/UX, Design Interactif</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Méthodologies &amp; Processus</strong></td>
+                        <td>Méthodes Agiles (Scrum), Git/GitHub, Optimisation de code</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- PROJETS -->
+        <section id="projects">
+            <h2 class="section-title">3. Projets Réalisés</h2>
+            <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/84wyfVfDCAF40PVegUrPOs/Untitled?node-id=0-1&embed-host=share" allowfullscreen></iframe>
+            
+            <div class="project-card">
+                <div class="project-title">Projet 1 : Campusa – Système Intégré de Gestion de Campus</div>
+                <div class="project-meta">Rôle : Développeuse Principale &amp; Conceptrice BD</div>
+                <p>Développement complet d'une application de bureau dédiée à la centralisation et à la gestion des activités académiques et administratives au sein d'un établissement d'enseignement supérieur.</p>
+                <ul>
+                    <li>Gestion complète des inscriptions d'étudiants et suivi des modules de cours par département.</li>
+                    <li>Génération automatique de tableaux de bord statistiques et d'états financiers synthétiques.</li>
+                    <li>Implémentation d'une interface fluide et réactive avec gestion des droits d'accès.</li>
+                </ul>
+                <div class="tech-tags">
+                    <span class="tag">Java</span>
+                    <span class="tag">JavaFX</span>
+                    <span class="tag">SQLite</span>
+                    <span class="tag">UML</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-title">Projet 2 : BioAttend – Plateforme Biométrique de Suivi de Présences</div>
+                <div class="project-meta">Rôle : Architecture Logicielle &amp; Modélisation UI/UX</div>
+                <p>Conception d'une solution innovante multiplateforme visant à automatiser l'émargement et le suivi d'assiduité des apprenants à l'aide de capteurs biométriques mobiles.</p>
+                <ul>
+                    <li>Authentification sécurisée via APIs biométriques natives (empreinte digitale et reconnaissance faciale).</li>
+                    <li>Géolocalisation et validation de présence sur site en temps réel.</li>
+                    <li>Conception de maquettes interactives haute fidélité pour une expérience utilisateur optimisée.</li>
+                </ul>
+                <div class="tech-tags">
+                    <span class="tag">Flutter</span>
+                    <span class="tag">Dart</span>
+                    <span class="tag">Figma</span>
+                    <span class="tag">Biometrics API</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PARCOURS -->
+        <section id="education">
+            <h2 class="section-title">4. Parcours Académique &amp; Certifications</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 25%;">Période</th>
+                        <th style="width: 45%;">Diplôme / Certification</th>
+                        <th style="width: 30%;">Établissement / Organisme</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>2023 - Présent</strong></td>
+                        <td>Diplôme d'Ingénieur en Génie Informatique et Télécommunications</td>
+                        <td>Université / École d'Ingénieurs</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2020 - 2023</strong></td>
+                        <td>Licence en Sciences Informatiques</td>
+                        <td>Faculté des Sciences</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2025</strong></td>
+                        <td>Certification Professionnelle en UI/UX Design &amp; Prototypage</td>
+                        <td>Organisme de Formation Certifiant</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- EXPÉRIENCES -->
+        <section id="experience">
+        </section>
+            <h2 class="section-title">5. Expériences Professionnelles</h2>
+        </section>
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/84wyfVfDCAF40PVegUrPOs/Untitled?node-id=0-1&embed-host=share" allowfullscreen></iframe>
+            
+            <div class="exp-item">
+                <div class="exp-title">Stagiaire en Développement Logiciel</div>
+                <div class="exp-meta">Entreprise Tech Solution | Juillet - Octobre 2025</div>
+                <ul>
+                    <li>Participation active au sein d'une équipe agile à la refonte d'un module critique de gestion des stocks.</li>
+                    <li>Rédaction des spécifications techniques et conception des modèles de données.</li>
+                    <li>Optimisation des requêtes SQL complexes, réduisant le temps de chargement des rapports de 50%.</li>
+                </ul>
+            </div>
+
+            <div class="exp-item">
+                <div class="exp-title">Lead Technique | Projets Collaboratifs Académiques</div>
+                <div class="exp-meta">Milieu Universitaire | 2024 - 2026</div>
+                <ul>
+                    <li>Direction et coordination technique de groupes de travail (équipes de 4 personnes).</li>
+                    <li>Garant de l'architecture logicielle, de la modélisation UML et de la cohérence des bases de données.</li>
+                    <li>Mise en place de flux de travail Git standardisés pour l'équipe.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2 class="section-title">6. Contact &amp; Collaboration</h2>
+            <p>
+                Je suis actuellement ouverte à de nouvelles opportunités professionnelles : stages de fin d'études, postes d'ingénieure junior ou collaborations sur des projets technologiques innovants. N'hésitez pas à me contacter pour échanger sur vos besoins ou pour planifier une démonstration de mes réalisations.
+            </p>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2026 DOUDOU ADAMA BOUBA SOLANGE. Tous droits réservés.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
